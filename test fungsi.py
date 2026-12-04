@@ -346,7 +346,7 @@ def render_animasi_saluran(kategori, b, yn, z, D_pipe, V, Fr, judul="Visualisasi
 
 
 # ==============================================================================
-# 3. PANDUAN SINGKAT POP-UP (ONBOARDING PENGGUNA BARU)
+# 3. PANDUAN SINGKAT YANG MUNCUL PAS (ONBOARDING PENGGUNA BARU)
 # ==============================================================================
 def _tutup_tutorial():
     st.session_state["show_tutorial"] = False
