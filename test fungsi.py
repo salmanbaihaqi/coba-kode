@@ -7,7 +7,7 @@ import streamlit.components.v1 as components
 
 
 # ==============================================================================
-# 1. FUNGSI PERHITUNGAN HIDROLIKA & RE-DESAIN OTOMATIS (SESUAI FLOWCHART YANG UDAH DI ACC SAMA PA INDRADI)
+# 1. FUNGSI PERHITUNGAN HIDROLIKA & RE-DESAIN OTOMATIS (yan ini udah ku ubah sesuai flowchart sam algoritma yang udah di acc pa indradi)
 # ==============================================================================
 def hitung_koefisien_korelasi(n=0.0, ks=0.0, C=0.0, R=1.0):
     if n > 0:
