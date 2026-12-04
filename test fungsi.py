@@ -567,9 +567,9 @@ def main():
         st.markdown(
             """
             **🚦 Warna Animasi Aliran:**
-            - 🟢 **Toska/Biru:** Subkritis (`Fr < 0.98`)
-            - 🟡 **Kuning:** Kritis (`0.98 – 1.02`)
-            - 🔴 **Merah:** Superkritis (`Fr > 1.02`)
+            - 🟢 **Toska/Biru:** Subkritis `Fr < 0.98`
+            - 🟡 **Kuning:** Kritis `0.98 – 1.02`
+            - 🔴 **Merah:** Superkritis `Fr > 1.02`
             """
         )
 
