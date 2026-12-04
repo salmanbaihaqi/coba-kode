@@ -581,7 +581,7 @@ def main():
     st.markdown(
         """
         <div class="main-banner">
-            <div class="hero-badge">🌊 Open-Channel Hydraulics Engineering</div>
+            <div class="hero-badge">🌊 Hydraulics Engineering</div>
             <h1>🌊 PROGRAM PERHITUNGAN HIDROLIKA SALURAN TERBUKA</h1>
             <p>📐 Analisis Geometri Penampang, ⚡ Kecepatan Aliran (Manning, Strickler, Chezy, Korelasi), 🚦 Evaluasi Froude &amp; 🛠️ Re-Desain Otomatis</p>
         </div>
