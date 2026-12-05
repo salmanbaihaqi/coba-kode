@@ -584,6 +584,7 @@ def main():
             <div class="hero-badge">🌊 Hydraulics Engineering</div>
             <h1>🌊 PROGRAM PERHITUNGAN HIDROLIKA SALURAN TERBUKA</h1>
             <p>📐 Analisis Geometri Penampang, ⚡ Kecepatan Aliran (Manning, Strickler, Chezy, Korelasi), 🚦 Evaluasi Froude &amp; 🛠️ Re-Desain Otomatis</p>
+            <p>Made by Salman and Abiyan</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -980,7 +981,7 @@ def main():
                 st.rerun()
 
         if st.session_state["selesai_analisis"]:
-            st.success("🙏 **Terimakasih telah menggunakan program hidrolika ini**")
+            st.success("**Terimakasih telah menggunakan program hidrolika ini** 🙏")
             st.markdown("#### ❓ Masih tetap ingin berada di web ini?")
             k_iya, k_keluar = st.columns(2)
             with k_iya:
